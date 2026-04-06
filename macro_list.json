@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-06",
-  "macro_count": "20",
+  "macro_count": "21",
   "macros": [
     {
       "upload_id": null,
@@ -408,6 +408,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "subsuming_vortex__diamondman__1775507738855.ast"
+    },
+    {
+      "upload_id": "10",
+      "macro_name": "Ashley Wave Trials",
+      "level_name": "Ashley Wave Trials",
+      "macro_author": "DiamondManYN",
+      "author_id": "1041118954573275156",
+      "clicks": null,
+      "id": null,
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": null,
+      "description": "No description provided.",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "ashley_wave_trials__diamondman__1775509041265.ast"
     }
   ]
 }
