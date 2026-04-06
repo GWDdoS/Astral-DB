@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-06",
-  "macro_count": "19",
+  "macro_count": "20",
   "macros": [
     {
       "upload_id": null,
@@ -388,6 +388,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "amethyst__diamondman__1775506920255.ast"
+    },
+    {
+      "upload_id": "9",
+      "macro_name": "Subsuming Vortex",
+      "level_name": "Subsuming Vortex",
+      "macro_author": "DiamondManYN",
+      "author_id": "1041118954573275156",
+      "clicks": null,
+      "id": null,
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": null,
+      "description": "No description provided.",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "subsuming_vortex__diamondman__1775507738855.ast"
     }
   ]
 }
