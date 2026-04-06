@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-06",
-  "macro_count": "18",
+  "macro_count": "19",
   "macros": [
     {
       "upload_id": null,
@@ -370,6 +370,24 @@
       "down_votes": [],
       "downloads": "1",
       "file": "thinking_space_ii__diamondman__1775505200079.ast"
+    },
+    {
+      "upload_id": "8",
+      "macro_name": "Amethyst",
+      "level_name": "Amethyst",
+      "macro_author": "DiamondManYN",
+      "author_id": "1041118954573275156",
+      "clicks": null,
+      "id": null,
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": null,
+      "description": "No description provided.",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "amethyst__diamondman__1775506920255.ast"
     }
   ]
 }
