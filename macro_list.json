@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-08",
-  "macro_count": "29",
+  "macro_count": "30",
   "macros": [
     {
       "upload_id": null,
@@ -570,6 +570,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "arcturus_gwddos_1775618389448.ast"
+    },
+    {
+      "upload_id": "19",
+      "macro_name": "Cicada3302",
+      "level_name": "CICADA3302",
+      "macro_author": "gwddos",
+      "author_id": "802347357332963348",
+      "clicks": "929",
+      "id": null,
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "That one level",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "cicada3302_gwddos_1775656139553.ast"
     }
   ]
 }
