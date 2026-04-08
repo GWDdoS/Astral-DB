@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-08",
-  "macro_count": "32",
+  "macro_count": "33",
   "macros": [
     {
       "upload_id": null,
@@ -624,6 +624,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "natural_disaster_gwddos_1775659931376.ast"
+    },
+    {
+      "upload_id": "22",
+      "macro_name": "Mayhem",
+      "level_name": "Mayhem ",
+      "macro_author": "gwddos",
+      "author_id": "802347357332963348",
+      "clicks": "268",
+      "id": "1941367376",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "No description provided.",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "mayhem_gwddos_1775690298122.ast"
     }
   ]
 }
