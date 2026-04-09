@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-09",
-  "macro_count": "33",
+  "macro_count": "34",
   "macros": [
     {
       "upload_id": null,
@@ -642,6 +642,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "mayhem_gwddos_1775698463713.ast"
+    },
+    {
+      "upload_id": "23",
+      "macro_name": "Anathema",
+      "level_name": "Anathema",
+      "macro_author": "gwddos",
+      "author_id": "802347357332963348",
+      "clicks": "502",
+      "id": "112313819",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "5274380",
+      "game_version": "2.2081",
+      "description": "Fnaf ahh level",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "anathema_gwddos_1775698658334.ast"
     }
   ]
 }
