@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-09",
-  "macro_count": "36",
+  "macro_count": "37",
   "macros": [
     {
       "upload_id": null,
@@ -696,6 +696,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "poocubed_gwddos_1775700788299.ast"
+    },
+    {
+      "upload_id": "26",
+      "macro_name": "Abyss of Darkness",
+      "level_name": "Abyss of Darkness",
+      "macro_author": "gwddos",
+      "author_id": "802347357332963348",
+      "clicks": "321",
+      "id": "49896559",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "Funny death note level",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "abyss_of_darkness_gwddos_1775768203111.ast"
     }
   ]
 }
