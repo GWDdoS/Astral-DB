@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-10",
-  "macro_count": "42",
+  "macro_count": "43",
   "macros": [
     {
       "upload_id": null,
@@ -810,6 +810,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "athanatos_pickogmd_1775856862998.ast"
+    },
+    {
+      "upload_id": "32",
+      "macro_name": "Allegiance",
+      "level_name": "Allegiance",
+      "macro_author": "kkman202",
+      "author_id": "1077768941839061113",
+      "clicks": "193",
+      "id": "20761188",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "another one (all 3 coins)",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "allegiance_kkman202_1775857164094.ast"
     }
   ]
 }
