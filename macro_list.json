@@ -45,7 +45,6 @@
       "game_version": "2.2081",
       "description": "This macro only works if youre using speedhack at 0.1x, what i think it might be is some kind of lag when fps switching.",
       "up_votes": [
-        "802347357332963348",
         "1180636603522220052",
         "1267660014840184956",
         "1360820060306018504",
@@ -53,7 +52,8 @@
         "1428012824013177014"
       ],
       "down_votes": [
-        "1246510881307885651"
+        "1246510881307885651",
+        "802347357332963348"
       ],
       "downloads": "16",
       "file": "formosa_lolygd__1772852676789.ast"
