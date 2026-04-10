@@ -750,7 +750,9 @@
       "random_on": "null",
       "game_version": null,
       "description": "No description provided.",
-      "up_votes": [],
+      "up_votes": [
+        "1340657547224285184"
+      ],
       "down_votes": [],
       "downloads": "0",
       "file": "sevvend_clubstep_pickogmd_1775852778832.ast"
