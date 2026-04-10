@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-10",
-  "macro_count": "39",
+  "macro_count": "40",
   "macros": [
     {
       "upload_id": null,
@@ -754,6 +754,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "sevvend_clubstep_pickogmd_1775852778832.ast"
+    },
+    {
+      "upload_id": "29",
+      "macro_name": "Lovers Sadness",
+      "level_name": "Lovers Sadness",
+      "macro_author": "kkman202",
+      "author_id": "1077768941839061113",
+      "clicks": "325",
+      "id": "113464561",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "imo, cool asymmetrical dual level",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "lovers_sadness_kkman202_1775854482984.ast"
     }
   ]
 }
