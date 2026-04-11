@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-11",
-  "macro_count": "52",
+  "macro_count": "53",
   "macros": [
     {
       "upload_id": null,
@@ -990,6 +990,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "acheron_pickogmd_1775935513727.ast"
+    },
+    {
+      "upload_id": "42",
+      "macro_name": "Duelo Maestro",
+      "level_name": "Duelo Maestro",
+      "macro_author": "kkman202",
+      "author_id": "1077768941839061113",
+      "clicks": "481",
+      "id": "23298409",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.208",
+      "description": "duel",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "duelo_maestro_kkman202_1775935940800.ast"
     }
   ]
 }
