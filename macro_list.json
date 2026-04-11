@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-11",
-  "macro_count": "53",
+  "macro_count": "54",
   "macros": [
     {
       "upload_id": null,
@@ -1008,6 +1008,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "duelo_maestro_kkman202_1775935940800.ast"
+    },
+    {
+      "upload_id": "43",
+      "macro_name": "Spectre",
+      "level_name": "Spectre",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "436",
+      "id": "110815379",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "1",
+      "game_version": "2.2081",
+      "description": "I think this is a decent zodiac sequel",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "spectre_pickogmd_1775937081105.ast"
     }
   ]
 }
