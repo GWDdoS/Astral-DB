@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-11",
-  "macro_count": "46",
+  "macro_count": "47",
   "macros": [
     {
       "upload_id": null,
@@ -882,6 +882,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "alika_kkman202_1775876840501.ast"
+    },
+    {
+      "upload_id": "36",
+      "macro_name": "Firework",
+      "level_name": "Firework",
+      "macro_author": "kkman202",
+      "author_id": "1077768941839061113",
+      "clicks": "325",
+      "id": "75206202",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "269699",
+      "game_version": "2.208",
+      "description": "tick",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "firework_kkman202_1775881899373.ast"
     }
   ]
 }
