@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-12",
-  "macro_count": "60",
+  "macro_count": "61",
   "macros": [
     {
       "upload_id": null,
@@ -1134,6 +1134,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "deimos_pickogmd_1775996602716.ast"
+    },
+    {
+      "upload_id": "50",
+      "macro_name": "Voltage",
+      "level_name": "Voltage",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "173",
+      "id": "131599104",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "1",
+      "game_version": "2.2081",
+      "description": "Most random level on the list",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "voltage_pickogmd_1775997280901.ast"
     }
   ]
 }
