@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-12",
-  "macro_count": "61",
+  "macro_count": "62",
   "macros": [
     {
       "upload_id": null,
@@ -1152,6 +1152,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "voltage_pickogmd_1775997280901.ast"
+    },
+    {
+      "upload_id": "51",
+      "macro_name": "Kosestsu",
+      "level_name": "Kosetsu",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "178",
+      "id": "109439644",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "1",
+      "game_version": "2.2081",
+      "description": "Very cold level",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "kosestsu_pickogmd_1776002435576.ast"
     }
   ]
 }
