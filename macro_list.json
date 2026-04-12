@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-12",
-  "macro_count": "57",
+  "macro_count": "58",
   "macros": [
     {
       "upload_id": null,
@@ -1080,6 +1080,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "kocmoc_pickogmd_1775986109784.ast"
+    },
+    {
+      "upload_id": "47",
+      "macro_name": "CHIL",
+      "level_name": "CHIL",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "229",
+      "id": "114281093",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "1",
+      "game_version": "2.2081",
+      "description": "This is a peak top 30",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "chil_pickogmd_1775986826343.ast"
     }
   ]
 }
