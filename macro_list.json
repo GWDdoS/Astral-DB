@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-12",
-  "macro_count": "58",
+  "macro_count": "59",
   "macros": [
     {
       "upload_id": null,
@@ -1098,6 +1098,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "chil_pickogmd_1775986826343.ast"
+    },
+    {
+      "upload_id": "48",
+      "macro_name": "Sucking Circles",
+      "level_name": "Sakupen Circles",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "139",
+      "id": "76962930",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "1",
+      "game_version": "2.2081",
+      "description": "Sucks to suck ig",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "sucking_circles_pickogmd_1775994485169.ast"
     }
   ]
 }
