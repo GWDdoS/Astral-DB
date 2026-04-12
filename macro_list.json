@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-12",
-  "macro_count": "65",
+  "macro_count": "66",
   "macros": [
     {
       "upload_id": null,
@@ -1227,6 +1227,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "snowbound_pickogmd_1776008601024.ast"
+    },
+    {
+      "upload_id": "55",
+      "macro_name": "Better Call Saul",
+      "level_name": "Saul Goodman",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "273",
+      "id": "90477539",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "1",
+      "game_version": "2.2081",
+      "description": "BETTER CALL SAUL",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "better_call_saul_pickogmd_1776009338073.ast"
     }
   ]
 }
