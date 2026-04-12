@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-12",
-  "macro_count": "69",
+  "macro_count": "70",
   "macros": [
     {
       "upload_id": null,
@@ -1299,6 +1299,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "sonic_wave_pickogmd_1776017227842.ast"
+    },
+    {
+      "upload_id": "59",
+      "macro_name": "Bloodbath",
+      "level_name": "Bloodbath",
+      "macro_author": "kkman202",
+      "author_id": "1077768941839061113",
+      "clicks": "273",
+      "id": "10565740",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.208",
+      "description": "Blood",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "bloodbath_kkman202_1776021146169.ast"
     }
   ]
 }
