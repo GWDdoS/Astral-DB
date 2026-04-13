@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-04-12",
-  "macro_count": "70",
+  "last_updated": "2026-04-13",
+  "macro_count": "71",
   "macros": [
     {
       "upload_id": null,
@@ -1317,6 +1317,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "bloodbath_kkman202_1776021146169.ast"
+    },
+    {
+      "upload_id": "60",
+      "macro_name": "Fear Factory",
+      "level_name": "Fear Factory",
+      "macro_author": "gwddos",
+      "author_id": "802347357332963348",
+      "clicks": "1",
+      "id": "80241850",
+      "ram_patching": "n",
+      "tps": "240/104000",
+      "random_on": "41687",
+      "game_version": "2.2081",
+      "description": "Easy level to bot ngl",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "fear_factory_gwddos_1776052025980.ast"
     }
   ]
 }
