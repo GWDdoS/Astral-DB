@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-13",
-  "macro_count": "77",
+  "macro_count": "78",
   "macros": [
     {
       "upload_id": null,
@@ -1447,6 +1447,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "apocalyptic_trilogy_pickogmd_1776101239194.ast"
+    },
+    {
+      "upload_id": "67",
+      "macro_name": "The Hallucination",
+      "level_name": "The Hallucination",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "339",
+      "id": "81139702",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.208",
+      "description": "The best Nine circles level",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "the_hallucination_pickogmd_1776105587378.ast"
     }
   ]
 }
