@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-13",
-  "macro_count": "81",
+  "macro_count": "82",
   "macros": [
     {
       "upload_id": null,
@@ -1519,6 +1519,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "stellar_night_pickogmd_1776110725711.ast"
+    },
+    {
+      "upload_id": "71",
+      "macro_name": "Edge of Destiny",
+      "level_name": "Edge of Destiny",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "321",
+      "id": "89187968",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.208",
+      "description": "Straight Fly Galore",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "edge_of_destiny_pickogmd_1776111898044.ast"
     }
   ]
 }
