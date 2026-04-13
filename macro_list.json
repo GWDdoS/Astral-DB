@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-13",
-  "macro_count": "72",
+  "macro_count": "73",
   "macros": [
     {
       "upload_id": null,
@@ -1357,6 +1357,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "bloodbath_pickogmd_1776057486459.ast"
+    },
+    {
+      "upload_id": "62",
+      "macro_name": "I Hate Renn",
+      "level_name": "I Hate Renn",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "189",
+      "id": "91204586",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "1",
+      "game_version": "2.2081",
+      "description": "Nice",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "i_hate_renn_pickogmd_1776059179723.ast"
     }
   ]
 }
