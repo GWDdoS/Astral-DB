@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-13",
-  "macro_count": "79",
+  "macro_count": "80",
   "macros": [
     {
       "upload_id": null,
@@ -1483,6 +1483,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "combustion_pickogmd_1776106284642.ast"
+    },
+    {
+      "upload_id": "69",
+      "macro_name": "Deadlier Clubstep",
+      "level_name": "Deadlier Clubstep",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "279",
+      "id": "96314787",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.208",
+      "description": "This Level SUCKS bro",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "deadlier_clubstep_pickogmd_1776108720603.ast"
     }
   ]
 }
