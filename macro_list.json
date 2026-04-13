@@ -827,7 +827,9 @@
       "random_on": "null",
       "game_version": "2.2081",
       "description": "another one (all 3 coins)",
-      "up_votes": [],
+      "up_votes": [
+        "1340657547224285184"
+      ],
       "down_votes": [],
       "downloads": "0",
       "file": "allegiance_kkman202_1775857164094.ast"
