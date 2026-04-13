@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-13",
-  "macro_count": "75",
+  "macro_count": "76",
   "macros": [
     {
       "upload_id": null,
@@ -1411,6 +1411,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "convulsion_pickogmd_1776097623579.ast"
+    },
+    {
+      "upload_id": "65",
+      "macro_name": "MINUSdry",
+      "level_name": "MINUSdry",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "262",
+      "id": "89414220",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.208",
+      "description": "I love this level's song",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "minusdry_pickogmd_1776098538193.ast"
     }
   ]
 }
