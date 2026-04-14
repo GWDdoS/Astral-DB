@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-14",
-  "macro_count": "86",
+  "macro_count": "87",
   "macros": [
     {
       "upload_id": null,
@@ -1609,6 +1609,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "aerial_gleam_gmp_for_life3_1776137548500.ast"
+    },
+    {
+      "upload_id": "76",
+      "macro_name": "Arctic Lights",
+      "level_name": "Arctic Lights",
+      "macro_author": "gmp_for_life3",
+      "author_id": "1276947788168691826",
+      "clicks": null,
+      "id": null,
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": null,
+      "description": "A light macro for Arctic Lights",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "arctic_lights_gmp_for_life3_1776137653603.ast"
     }
   ]
 }
