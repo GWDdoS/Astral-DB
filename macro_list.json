@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-14",
-  "macro_count": "88",
+  "macro_count": "89",
   "macros": [
     {
       "upload_id": null,
@@ -1645,6 +1645,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "defeated_circles_gmp_for_life3_1776137852135.ast"
+    },
+    {
+      "upload_id": "78",
+      "macro_name": "Cobwebs",
+      "level_name": "Cobwebs",
+      "macro_author": "gmp_for_life3",
+      "author_id": "1276947788168691826",
+      "clicks": null,
+      "id": null,
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "A light macro for the level \"Cobwebs\"",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "cobwebs_gmp_for_life3_1776138519887.ast"
     }
   ]
 }
