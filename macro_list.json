@@ -596,7 +596,9 @@
       "random_on": "null",
       "game_version": "2.2081",
       "description": "That one level",
-      "up_votes": [],
+      "up_votes": [
+        "802347357332963348"
+      ],
       "down_votes": [],
       "downloads": "0",
       "file": "cicada3302_gwddos_1775656139553.ast"
