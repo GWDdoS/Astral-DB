@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-14",
-  "macro_count": "97",
+  "macro_count": "98",
   "macros": [
     {
       "upload_id": null,
@@ -1816,6 +1816,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "every_end_pickogmd_1776181973874.ast"
+    },
+    {
+      "upload_id": "87",
+      "macro_name": "The Salt Factory",
+      "level_name": "The Salt Factory",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "283",
+      "id": "113045735",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "1",
+      "game_version": "2.208",
+      "description": "G269's remix is mush better than the original imo",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "the_salt_factory_pickogmd_1776182810420.ast"
     }
   ]
 }
