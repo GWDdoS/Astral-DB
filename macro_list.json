@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-14",
-  "macro_count": "92",
+  "macro_count": "93",
   "macros": [
     {
       "upload_id": null,
@@ -1717,6 +1717,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "aquamarine_pickogmd_1776144401253.ast"
+    },
+    {
+      "upload_id": "82",
+      "macro_name": "Unnerfed Sakupen Circles",
+      "level_name": "Sakupen Circles",
+      "macro_author": "gmp_for_life3",
+      "author_id": "1276947788168691826",
+      "clicks": null,
+      "id": "10887708",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "A macro for \"Astral beats the demonlist\"",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "unnerfed_sakupen_circles_gmp_for_life3_1776145110972.ast"
     }
   ]
 }
