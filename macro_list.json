@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-14",
-  "macro_count": "94",
+  "macro_count": "95",
   "macros": [
     {
       "upload_id": null,
@@ -1753,6 +1753,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "the_only_wish_pickogmd_1776145179491.ast"
+    },
+    {
+      "upload_id": "84",
+      "macro_name": "Ordinary",
+      "level_name": "Ordinary",
+      "macro_author": "gmp_for_life3",
+      "author_id": "1276947788168691826",
+      "clicks": null,
+      "id": "105593215",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "A macro for \"Astral beats the demonlist\"",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "ordinary_gmp_for_life3_1776146120009.ast"
     }
   ]
 }
