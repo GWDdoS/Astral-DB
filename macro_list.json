@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "last_updated": "2026-04-14",
-  "macro_count": "91",
+  "macro_count": "92",
   "macros": [
     {
       "upload_id": null,
@@ -1699,6 +1699,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "sakupen_hell_gmp_for_life3_1776139940033.ast"
+    },
+    {
+      "upload_id": "81",
+      "macro_name": "Aquamarine",
+      "level_name": "Aquamarine",
+      "macro_author": "pickogmd",
+      "author_id": "1340657547224285184",
+      "clicks": "186",
+      "id": "77331805",
+      "ram_patching": "n",
+      "tps": "240.0",
+      "random_on": "null",
+      "game_version": "2.208",
+      "description": "Renn is the GOAT!!",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "aquamarine_pickogmd_1776144401253.ast"
     }
   ]
 }
