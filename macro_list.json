@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-04-15",
-  "macro_count": "102",
+  "last_updated": "2026-04-16",
+  "macro_count": "103",
   "macros": [
     {
       "upload_id": null,
@@ -1907,6 +1907,24 @@
       "down_votes": [],
       "downloads": "0",
       "file": "walter_white_gmp_for_life3_1776287595783.ast"
+    },
+    {
+      "upload_id": "92",
+      "macro_name": "Astral Acc Test 2",
+      "level_name": "Aeternus",
+      "macro_author": "soggified_67",
+      "author_id": "1360820060306018504",
+      "clicks": null,
+      "id": "102646926",
+      "ram_patching": "n",
+      "tps": "240",
+      "random_on": "null",
+      "game_version": "2.2081",
+      "description": "No description provided.",
+      "up_votes": [],
+      "down_votes": [],
+      "downloads": "0",
+      "file": "astral_acc_test_2_gwddos_1776310105446.ast"
     }
   ]
 }
