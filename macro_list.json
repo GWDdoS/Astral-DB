@@ -5,36 +5,6 @@
   "macros": [
     {
       "upload_id": null,
-      "macro_name": "Rain",
-      "level_name": "Rain",
-      "macro_author": "malbacoo",
-      "author_id": "1241862272234688523",
-      "clicks": null,
-      "id": null,
-      "ram_patching": "n",
-      "tps": "240.0",
-      "random_on": null,
-      "game_version": "2.2081",
-      "description": "No description provided.",
-      "up_votes": [
-        "849413863124238357",
-        "802347357332963348",
-        "1337902632018378762",
-        "885913510142423101",
-        "1241862272234688523",
-        "1360820060306018504",
-        "1447337474878738565",
-        "1340657547224285184",
-        "1394787420368797777"
-      ],
-      "down_votes": [
-        "1246510881307885651"
-      ],
-      "downloads": "7",
-      "file": "rain_gwddos_1772594111285.ast"
-    },
-    {
-      "upload_id": null,
       "macro_name": "Formosa",
       "level_name": "Formosa",
       "macro_author": "lolygd.",
@@ -82,29 +52,6 @@
       ],
       "downloads": "5",
       "file": "mute_evasion_gwddos_1773016109739.ast"
-    },
-    {
-      "upload_id": null,
-      "macro_name": "EATOT26 [133208337]",
-      "level_name": "Everywhere at the end of time",
-      "macro_author": "meltinglce",
-      "author_id": "536309468967993375",
-      "clicks": null,
-      "id": "133208337",
-      "ram_patching": null,
-      "tps": null,
-      "random_on": null,
-      "game_version": "2.2081",
-      "description": "A test for converting a macro with a large length for astral. Converted from 84kb to 52kb. Will i check to see if it works? Hell no",
-      "up_votes": [
-        "802347357332963348"
-      ],
-      "down_votes": [
-        "1246510881307885651",
-        "849413863124238357"
-      ],
-      "downloads": "3",
-      "file": "eatot26__133208337__gwddos_1773289672940.ast"
     },
     {
       "upload_id": null,
